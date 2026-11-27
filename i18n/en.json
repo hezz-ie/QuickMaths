@@ -1,0 +1,9 @@
+{
+  "calc.title": "Calculator",
+  "calc.copyAction": "Copy",
+  "calc.useAction": "Use result",
+  "calc.copyHint": "Press Enter to copy",
+  "calc.subtitle": "%1 · Press Enter to copy",
+  "calc.copied": "Copied %1",
+  "calc.copiedDetail": "%1 = %2"
+}
