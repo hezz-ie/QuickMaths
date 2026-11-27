@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "io.github.hezz-ie.quickmaths",
   "name": "QuickMaths",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "Hezzie",
   "license": "MIT",
   "description": "Raycast-style instant math calculations right inside the Omarchy Super menu",
